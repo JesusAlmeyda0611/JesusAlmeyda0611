@@ -1,3 +1,4 @@
+
 <div align="center">
   <img src="./banner-jesus.png" width="100%" alt="Jesús Almeyda Chico - Ingeniería de Sistemas" />
 </div>
@@ -5,8 +6,6 @@
 <br/>
 
 <div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:123B68,100:00C9FF&height=190&section=header&text=JESÚS%20ALMEYDA%20CHICO&fontSize=34&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Ingeniería%20de%20Sistemas%20%7C%20Desarrollo%20%7C%20Bases%20de%20Datos&descAlignY=60&descSize=14" width="100%" />
 
 <a href="https://readme-typing-svg.demolab.com">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3000&pause=1000&color=00C9FF&center=true&vCenter=true&width=650&lines=Hola%2C+soy+Jes%C3%BAs+Almeyda;Estudiante+de+Ingenier%C3%ADa+de+Sistemas;Interesado+en+bases+de+datos+y+desarrollo;Aprendiendo%2C+creando+y+mejorando+cada+d%C3%ADa" alt="Typing SVG" />
@@ -97,8 +96,8 @@ Me gusta aprender nuevas herramientas, experimentar con tecnologías y desarroll
 
 <div align="center">
 
-<a href="https://github.com/Jesus0611-ux/preverix-AlmeydaChico">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=Jesus0611-ux&repo=preverix-AlmeydaChico&theme=tokyonight&hide_border=true" />
+<a href="https://github.com/JesusAlmeyda0611/PREVERIX">
+  <img src="https://github-readme-stats.vercel.app/api/pin/?username=JesusAlmeyda0611&repo=PREVERIX&theme=tokyonight&hide_border=true" />
 </a>
 
 </div>
@@ -109,7 +108,7 @@ Proyecto desarrollado individualmente, orientado al análisis y gestión de info
 
 Este proyecto me permitió trabajar con herramientas de desarrollo, bases de datos, automatización e inteligencia artificial, fortaleciendo mis conocimientos mediante una experiencia práctica.
 
-[![Ver repositorio](https://img.shields.io/badge/Ver%20proyecto-en%20GitHub-00C9FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Jesus0611-ux/preverix-AlmeydaChico)
+[![Ver repositorio](https://img.shields.io/badge/Ver%20proyecto-en%20GitHub-00C9FF?style=for-the-badge&logo=github&logoColor=white)](https://github.com/JesusAlmeyda0611/PREVERIX)
 
 ---
 
@@ -135,7 +134,7 @@ Este proyecto me permitió trabajar con herramientas de desarrollo, bases de dat
 
 <div align="center">
 
-<a href="mailto:jesusalmeylda06112@gmail.com">
+<a href="mailto:jesusalmeyda06112@gmail.com">
   <img src="https://img.shields.io/badge/Correo-Contactarme-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
