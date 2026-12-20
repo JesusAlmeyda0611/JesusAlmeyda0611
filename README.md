@@ -128,19 +128,24 @@ Este proyecto me permitió trabajar con herramientas de desarrollo, bases de dat
 
 ---
 
+
 ## 📫 Contacto
 
 ¿Tienes alguna oportunidad, proyecto o propuesta de colaboración? ¡Me gustaría conectar!
 
 <div align="center">
 
-<a href="mailto:jesusalmeyda06112@gmail.com">
-  <img src="https://img.shields.io/badge/Correo-Contactarme-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+<a href="https://mail.google.com/mail/?view=cm&fs=1&to=jesusalmeyda06112@gmail.com&su=Contacto%20profesional">
+  <img src="https://img.shields.io/badge/Enviar%20un%20correo-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
 </a>
 
 <a href="https://www.linkedin.com/in/jes%C3%BAs-almeyda-chico-20377b342/">
-  <img src="https://img.shields.io/badge/LinkedIn-Mi%20perfil-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  <img src="https://img.shields.io/badge/LinkedIn-Conectar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
 </a>
+
+<br/><br/>
+
+📧 **Correo:** [jesusalmeyda06112@gmail.com](mailto:jesusalmeyda06112@gmail.com)
 
 </div>
 
